@@ -1,0 +1,403 @@
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+a{
+    color: #e2e0e0;
+    text-decoration: none;
+}
+body{
+    background-color: #242424;
+}
+nav{
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    justify-content: space-between;
+    height: 80px;
+
+}
+.logo{
+    color: aquamarine;
+    font-size: 30px;
+    font-weight: 600;
+}
+nav .links a:not(:last-child){
+    margin-right: 20px;
+}
+nav .Login button{
+    padding: 8px 14px;
+    background-color: #242424;
+    color: #e2e0e0;
+    border: none;
+    cursor: pointer;
+
+
+}
+nav .Login button.signup{
+    border: 1px solid white;
+    border-radius: 4px;
+    margin-left: 14px;
+}
+
+header{
+    padding: 0 80px;
+    height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: space-between;
+
+}
+header .left{
+    width: 700px;
+}
+header .left h1 span{
+    color: aquamarine;
+}
+header .left h1{
+    font-size: 80px;
+}
+header .left p{
+    margin: 40px 0;
+    color: #777;
+
+}
+header .left a{
+    background-color: black;
+    display: flex;
+    width: 200px;
+    border-radius: 60px;
+    align-items: center;
+    padding: 8px;
+
+}
+header .left a img{
+    background-color: #fff;
+    border-radius: 50%;
+}
+header .left a span{
+    margin-left: 10px;
+}
+.loginhead h1{
+    
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 60px;
+    width: 300px;
+    font-size: 60px;
+}
+.loginhead h1 span{
+    color: aquamarine;
+    
+}
+.loginhead{
+    align-items: start;
+    height: 300px;
+    border-radius: 3px;
+    display: inline-block;
+    float: left;
+}
+.loginoflogin button{
+    display: none;
+    background-color: aquamarine;
+}
+#mainlogdiv {
+    padding: 0 80px;
+    display: inline-block;
+    width: 600px;
+    height: 500px;
+    text-align: center;
+    border-radius: 6px;
+    background-color: rgb(238, 234, 234);
+    box-shadow: 1px 1px 4px aquamarine, 0 1px 4px aquamarine;
+    margin-left: 200px;
+    margin-top: 80px;
+}
+#mainlogdiv .divof1{
+    border: 1px solid;
+    padding: 8px;
+    width: 300px;
+    margin-left: 65px;
+    background-color: #242424;
+    color: white;
+    border-radius: 10px;
+    height: 40px;
+    margin-top: 60px;
+    padding-top: 10px;
+
+
+}
+#mainlogdiv p{
+    margin-top: 10px;
+
+
+
+
+}
+
+.loginkey1{
+    background-color: white;
+    width: 300px;
+    margin-left: 65px;
+    border-radius: 7px;
+    color: white;
+    display: relative;
+    flex-direction: column;
+    gap: 0;
+    height: 50px;
+    
+    
+    
+    
+    
+}
+.emlab{
+    
+    background-color: white;
+    color: rgb(8, 8, 8);
+    font-size: 9px;
+    font-weight: bold;
+    cursor: text ;
+
+    padding-bottom: 45px;
+    position: absolute;
+    border: px solid;
+    padding-right: 296px;
+    left: 806px;
+    top: 301px;
+    border-radius: 7px;
+    
+    
+}
+.emlab p{
+
+    position: absolute;
+    bottom: 30px;
+    left: 5px;
+}
+.loginkey1 input{
+    background-color: white;
+    width: 270px;
+    height: 20px;
+    outline: none;
+    border: none;
+    text-size-adjust: 20px;
+    position: absolute;
+    left: 820px;
+    top: 322px;
+
+}
+.emlab, .divof1 input{
+    margin: 0;
+}
+
+.loginkey1:hover{
+    border: 1px solid black;
+}
+
+.loginkey1:focus-within{
+    border: 2px solid black;
+}
+
+.loginkey2{
+    background-color: white;
+    width: 300px;
+    margin-left: 65px;
+    border-radius: 7px;
+    color: white;
+    display: relative;
+    flex-direction: column;
+    gap: 0;
+    height: 50px;
+    margin-top: 20px;
+        
+    
+    
+}
+.loginkey2 label{
+        background-color: white;
+    color: rgb(8, 8, 8);
+    font-size: 11px;
+    font-weight: bold;
+    padding-right: 240px;
+    margin: 0;
+    padding-bottom: 27px;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    cursor: text ;
+    
+   padding-bottom: 45px;
+    position: absolute;
+    
+    padding-right: 295px;
+    left: 806px;
+    top: 371px;
+    border-radius: 7px;
+    
+
+    
+
+    
+}
+submitbut{
+    display: flex;
+    flex-direction:;
+    align-items: center;
+    
+}
+.submitbut:not(:hover){
+    animation-name: hoverout;
+    animation-duration: 0.2s;
+    animation-fill-mode: forwards;
+}
+@keyframes hoverout {
+    to{
+        border-radius: 7px;
+        padding-right: 20px;
+    }
+    
+}
+.submitbut .doorimg{
+    position: absolute;
+    width: 18px !important;
+    color: white !important;
+    height: 18px;
+    margin-right: 20px i;
+    right: 604px;
+    bottom: 262px;
+    visibility: hidden;
+    
+
+}
+.submitbut:hover .doorimg{
+    animation-name: hideimg;
+    animation-duration: 0.1s;
+    animation-delay: 0ms;
+    animation-fill-mode: forwards;
+}
+.loginkey2 label p{
+    position: absolute;
+    bottom: 30px;
+    font-size: 9px;
+    left: 5px;
+
+}    
+.loginkey2 input{
+    background-color: white;
+    width: 270px;
+    height: 20px;
+    outline: none;
+    border: none;
+    position: absolute;
+    left: 820px;
+    top: 392px;
+
+    
+    
+    
+
+}
+.loginkey2:hover{
+    border: 1px solid black;
+}
+
+.loginkey2:focus-within{
+    border: 2px solid black;
+}
+.submitbut{
+    width: 300px;
+    margin-right: 10px;
+    margin-top: 20px;
+    height: 40px;
+    border-radius: 7px;
+    background-color: #242424;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+.image{
+    width: 17px;
+    height: 17px;
+    margin-bottom: 1px;
+    margin-right: 7px;
+    margin-left: 50px;
+} 
+.divof1{
+    display: flex;    
+ 
+
+ 
+    
+}
+.gimg{
+   align-items: center;
+}
+.submitbut:hover{
+    animation-name: loginkey;
+    animation-duration: 0.2s;
+    animation-fill-mode: forwards;
+}
+
+#mainlogdiv{
+    align-items: center;
+    padding-top: 10px;
+    border-radius: ;
+}
+.resetpass{
+    margin-top: 45pX;
+
+}
+.createacc{
+    margin-top: 20px;
+}
+.resetpass a{
+    color: rgb(108, 170, 233);
+    
+}
+
+.createacc a{
+    color: rgb(108, 170, 233);;
+}
+@keyframes loginkey{
+    to{
+        border-radius: 0;
+        padding-left: 20px;
+        
+    }
+
+}
+@keyframes hideimg {
+    0%{
+        visibility: visible;
+        opacity: 0.25;
+        left: 912px;
+    }
+    25%{
+        visibility: visible;
+        opacity: 0.2;
+        left: 913px;
+        
+    }
+    50%{
+        visibility: visible;
+        opacity: 0.3;
+        left: 914px;
+    }
+    100%{
+        visibility: visible;
+        opacity: 1;
+        left: 915px;
+    }
+
+
+    
+    
+}
